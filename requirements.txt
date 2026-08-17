@@ -1,0 +1,11 @@
+pandas
+openpyxl
+langgraph
+langgraph-prebuilt==1.0.6
+langchain==1.2.6
+langchain-community==0.4.1
+langchain-groq==1.1.2
+python-dotenv==1.2.1
+SQLAlchemy==2.0.48
+openpyxl==3.1.5
+streamlit==1.51.0
